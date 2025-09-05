@@ -1,0 +1,107 @@
+
+/* Start Global */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* End Global */
+
+
+
+
+
+/* Start Product.price in Task1*/
+.Product.price {
+    background-color: lightgray;
+    border-radius: 15px;
+    padding: 10px 45px;
+    border: 30px solid #858585;
+    margin-inline: 250px;
+}
+
+h1 {
+    text-align: center;
+    margin-block: 20px;
+    margin-bottom: 40px;
+    font-family: sans-serif;
+    font-size: 45px;
+    text-transform: uppercase;
+    word-spacing: 17px;
+    letter-spacing: 5px;
+    color: #ce00ff;
+    text-shadow: 5px 0px 0px #ffffff;
+}
+
+p {
+    font-family: emoji;
+    font-size: 25px;
+    word-spacing: 5px;
+    letter-spacing: 1px;
+    color: maroon;
+}
+
+input{
+    width: 100%;
+    margin-top: 0px;
+    padding: 10px 15px;
+    font-size: 20px;
+    /* color: red; */
+    border: 2px solid wheat;
+    outline-style: none;
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}    
+
+#Discount_value{
+    color: hotpink;
+}
+
+#Price_after_discount{
+    color: red;
+}
+
+button{
+    padding: 15px 15px;
+    color: white;
+    background-color: #0073ff;
+    font-size: 25px;
+    cursor: pointer;
+    border: none;
+    border-radius: 25px;
+    -webkit-border-radius: 25px;
+    -moz-border-radius: 25px;
+    -ms-border-radius: 25px;
+    -o-border-radius: 25px;
+}
+
+button:hover{
+    color: black;
+    background-color: white;
+    border: 1px solid black;
+}
+
+#button2{
+    font-size: 25px;
+} 
+/* End Product.price in Task1*/
+
+
+
+
+
+/* Start @media */
+@media screen and (max-width:906px){
+    .Product.price {
+    width: 100%;
+    background-color: lightgray;
+    border-radius: 15px;
+    padding: 10px 45px;
+    border: 30px solid #858585;
+    margin-inline: 0px;
+    color: white;
+}
+
+}
+/* End @media */
